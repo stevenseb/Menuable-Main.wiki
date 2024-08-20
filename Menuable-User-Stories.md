@@ -1,4 +1,4 @@
-### **TaskWave is an easy to use and feature-rich kanban board style system. It allows teams to collaborate and track tasks, projects and progress all in one place.**
+### **Menuable is a lightweight food ordering app that allows customers to place orders based on the menu of the week for weekend delivery.**
 
 # Signup
 ### **As an unauthorized user, I want to be able to signup to use the app via a modal that allows me to create a username and password to login**
@@ -31,27 +31,22 @@
 2. If I am a user who is signed up
      * I will be able to login from the homepage
 # Demo User
-### **As a first-time user who just wants to try out TaskWave, I want to be able to login as a demo user with a single button click on the login and signup form, so that I can explore the site features without having to signup.**
+### **As a first-time user who just wants to try out Menuable, I want to be able to login as a demo user with a single button click on the login and signup form, so that I can explore the site features without having to signup.**
 ### _Questions_
-* Will the user be able to create a board?
-    * Yes, in order to demonstrate the features this is necessary.
-* Will the user be able to create lists?
-     * Yes, the user will be able to create lists for demo purposes.
-* Will the user be able to create cards on lists?
-     * Yes, the user will be able to create cards on lists for demo purposes.
-* Will the user be able to invite other members to the board?
-    * Since it is a Demo user, no.
+* Will the user be able to view menu items?
+    * Yes, just as a non-logged in user will be able to view menu items.
+* Will the user be able to add/remove items from the cart?
+     * Yes, because there will be no actual linked payment system and the user will be alerted that the order is for demonstration purposes only.
+* Will the user be able to complete an order?
+     * Yes, the user will be able to create and submit an order for demonstration purposes.
+* Will the user be able to view order history?
+    * Yes, for demonstration purposes, a user will be able to view the previous orders page of the demo account.
 * What routes should we use for the Demo user?
-    * The Demo user will have access to the “/“ homepage.
+    * The Demo user will have access to the “/“ menu page.
+    * The Demo user will have access to the "users/demo/orders" previous orders page.
     * The Demo user will have access to a Demo “/users/demo” profile page.
-* Will the user be able to view other boards?
-   * No, the Demo user will not be able to view other boards.
-* Will the user be able to create lists?
-    * Yes, demo user will be able to create cards on the demo boards.
-* Will the user be able to create cards?
-    * Yes, demo user will be able to create cards on the demo boards.
-* Will the user be able to comment on boards?
-    * Only on the board they created or that exist on the demo account.
+* Will the user be able to receive actual orders?
+   * No, the Demo user will not be able to receive orders nor enter any payment information as the site is for demonstration purposes only.
 # Boards
 ## Create Board
 ### **As an authorized user, I want to be able to create a new board so that I can organize my project or workflow.**
