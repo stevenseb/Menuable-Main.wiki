@@ -1,8 +1,9 @@
 
 
-![TaskWaveBanner](https://github.com/user-attachments/assets/10ad9a23-3c5f-482b-a5e0-a790e586d80d)
+![ComideriaRussa](https://github.com/user-attachments/assets/7bd0e524-588c-4cd8-ab7d-3bb570e242b1)
 
 # TaskWave is a Fresh Take on the Kanban Board System
+
 # [[Task List]]
 
 # [[Features List]]
