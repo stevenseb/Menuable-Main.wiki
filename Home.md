@@ -4,8 +4,6 @@
 
 # Menuable is a brandable app for small or home-based prepared food delivery services. Represented here by a Slavic food caterer from Buenos Aires, Argentina
 
-# [[Task List]]
-
 # [[Features List]]
 
 # [[TaskWave User Stories]]
