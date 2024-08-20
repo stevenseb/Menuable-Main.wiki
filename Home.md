@@ -1,6 +1,6 @@
 
 
-![ComideriaRussa](https://github.com/user-attachments/assets/7bd0e524-588c-4cd8-ab7d-3bb570e242b1 width="200")
+![ComideriaRussa](https://github.com/user-attachments/assets/7bd0e524-588c-4cd8-ab7d-3bb570e242b1)
 
 # by:
 
