@@ -6,7 +6,7 @@
 
 # [[Features List]]
 
-# [[TaskWave User Stories]]
+# [[Menuable User Stories]]
 
 # [[Database Schema]]
 
