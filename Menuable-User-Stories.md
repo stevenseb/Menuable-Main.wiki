@@ -58,64 +58,30 @@
 ### _Acceptance Criteria_
 1. If I am a user that is signed-in
     * When I am at the "menu" route
-    * I should see either:
+    * I should see:
          * A header followed by all the available items on the current menu.
          * Each item will have a card with information about the item and a button to add the item to the cart.
-2. When I click "Create Your First Board"
-    * I will be shown a form to create a board
-    * When I create and save the board it will be visible in my profile page
-    * When I click on the board it will open and display on the page
+2. When I click "View Cart"
+    * I will be shown a modal with the items I added to the cart.
+    * I will have the ability to increase/decrease the desired quantity of items.
+    * I will have the ability to delete items from the cart and to delete the entire cart.
 3. When I refresh the page
      * Then I should still be logged in
-## Update/Delete Board
-**As a board owner, I want to be able to edit and delete a board I created.**
+## Reviews
+**As a logged in user, I want to be able to leave a review for menu items**
 ### _Questions_
-* Will a board owner be able to edit a board they created?
-    * Yes a board owner can edit a board they created.
-* Will a board owner be able to delete a board they created?
-     * Yes a board owner can delete a board they created.
+* Will a logged in user be able to create a review?
+    * Yes a board owner can leave a review and rating for menu items.
+* Will a board owner be able to delete a review they created?
+     * Yes a board owner can delete a review they created.
+* Will a logged in user be able to edit reviews they created?
+    * Yes a logged in user will be able to edit reviews that they created.
 ### _Acceptance Criteria_
-1. Given that I am a logged-in user and the board owner/creator
-    * When I update a board I will be shown a form to make changes and save
+1. Given that I am a logged-in user
+    * When I click leave a review for a menu item, I will see a form modal to create a review
     * When I save it, my changes will be visible
-    * When I delete a board
+    * When I delete a review
     * I will be prompted a second time before deletion
     * After I click confirm
-    * The board and all of its content will be deleted
-## Add members to board
-### **As an authorized user and creator of a board, I want to be able to add team members so that they can access the board.**
-### _Questions_
-* Will a user be able to add team members that are signed up to their board as collaborators?
-    * Yes, a board owner will be able to add team members to their board using the username of signed up users.
-* Will a board owner be able to add team members that haven't signed up yet to their board as collaborators?
-    * No, a board owner will not be able to add team members unless they have signed up for an account first.
-### _Acceptance Criteria_
-1. As a logged-in user and board owner/creator
-    * When I add a member to my board by registered username
-    * The user will be listed as a member and they will have access to the board and its content
-### **As an authorized user and member of a board, I want to be able to access and view the board so that I can be in the loop on task assignments and progress.**
-### _Questions_
-* Will an authorized user be able to access and view a board and its content when logged in?
-    * Yes, an authorized user who is given access by the board owner will be able to access and view a board and its content when logged in.
-* Will an authorized user be able to edit or delete a board?
-    * No, only the board creator can edit or delete a board.
-### _Acceptance Criteria_
-1. If I am a user who is not signed up
-    * I will not be able to view any boards nor their content
-2. If I am a user that is not a member of a board or the creator of a board
-    * I will not be able to view the board nor its content
-3. If I am a logged-in user
-    * I will be able to view any board that I created or that I am a member of in addition to its content
-# Review
-## Create a List
-### **As an authorized user and creator or member of a board, I want to be able to create custom lists on my board so that I can monitor and control work flow.**
-### _Questions_
-* Will a board creator be able to create lists to be named and arranged as they want?
-    * Yes, a board creator will be able to create lists within a board they created as well as name and organize them as they want.
-* Will a board member be able to create lists to be named and arranged as they want?
-    * Yes, a member will be able to create lists on boards where they are a member.
-### _Acceptance Criteria_
-1. If I am not a registered user or not logged in
-    * I will not be able to create new lists
-2. If I am logged in and the board owner/creator or member
-    * I will be able to create new lists on the board
+    * The review will be deleted
+
