@@ -84,4 +84,9 @@
     * I will be prompted a second time before deletion
     * After I click confirm
     * The review will be deleted
+    * When I click edit a review that I created
+    * I will see a modal form to edit my review and when saved
+    * I will see the changes to my review
+
+
 
