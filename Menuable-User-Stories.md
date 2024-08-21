@@ -41,6 +41,8 @@
      * Yes, the user will be able to create and submit an order for demonstration purposes.
 * Will the user be able to view order history?
     * Yes, for demonstration purposes, a user will be able to view the previous orders page of the demo account.
+* Will the user be able to read or create reviews?
+    * Yes, for demonstration purposes, a user will be able to view and create reviews.
 * What routes should we use for the Demo user?
     * The Demo user will have access to the “/“ menu page.
     * The Demo user will have access to the "users/demo/orders" previous orders page.
