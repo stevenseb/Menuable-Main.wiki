@@ -6,7 +6,7 @@
 * How will an unregistered and unauthorized user be able to become an authorized user?
     * An unregistered and unauthorized user will be able to sign up for the website via a sign-up form modal.
 * What information will the user provide to sign up?
-     * The user will provide an email address, first name, last name, and preferred password on a clearly laid-out form.
+     * The user will provide an email address, first name, last name, phone number, delivery address and preferred password on a clearly laid-out form.
 * What happens if the user provides invalid data?
      * If the user provides invalid data, the form will display error messages for each invalid field and the submit button will be inactive. This allows the user to easily correct the errors and continue the signup process.
 # Login
@@ -47,20 +47,20 @@
     * The Demo user will have access to a Demo “/users/demo” profile page.
 * Will the user be able to receive actual orders?
    * No, the Demo user will not be able to receive orders nor enter any payment information as the site is for demonstration purposes only.
-# Boards
-## Create Board
-### **As an authorized user, I want to be able to create a new board so that I can organize my project or workflow.**
+# Menu
+## Create a Cart
+### **As an authorized user, I want to be able to create a cart so that I can add items to place an order.**
 ### _Questions_
-* Will a user be able to create a new board?
-     * Yes, any authorized user can create a new board.
-* Will a user be able to view any board they created?
-    * Yes, a user, when logged in, will be able to view any boards they have created.
+* Will a user be able to create a cart?
+     * Yes, any authorized user can create a cart by adding the first item.
+* Will a user be able to view their current cart?
+    * Yes, a user, when logged in, will be able to view the current contents of the cart.
 ### _Acceptance Criteria_
 1. If I am a user that is signed-in
-    * When I am at the "users/username" route
+    * When I am at the "menu" route
     * I should see either:
-         * A header, background and a "Create Your First Board" button if I have zero boards
-         * A list of boards I have created and/or are a member of
+         * A header followed by all the available items on the current menu.
+         * Each item will have a card with information about the item and a button to add the item to the cart.
 2. When I click "Create Your First Board"
     * I will be shown a form to create a board
     * When I create and save the board it will be visible in my profile page
@@ -106,7 +106,7 @@
     * I will not be able to view the board nor its content
 3. If I am a logged-in user
     * I will be able to view any board that I created or that I am a member of in addition to its content
-# Lists
+# Review
 ## Create a List
 ### **As an authorized user and creator or member of a board, I want to be able to create custom lists on my board so that I can monitor and control work flow.**
 ### _Questions_
