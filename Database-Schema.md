@@ -1,5 +1,4 @@
-![Menuable](https://github.com/user-attachments/assets/a23cc080-9844-4c74-b862-5ee39b98445a)
-
+![MenuableDB](https://github.com/user-attachments/assets/9dc7a55f-bc63-4a43-980e-d627d9615ee2)
 
 ## _Users_
 | column name | data type | details |
