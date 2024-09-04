@@ -22,6 +22,3 @@
 
 # [[Wireframe]]
 
-
-
-# [[Redux Store]]
